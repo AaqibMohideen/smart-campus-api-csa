@@ -1,0 +1,6 @@
+# Ignore build files
+/Smart-Campus-API/target/
+
+# Ignore OS junk
+.DS_Store
+Thumbs.db
